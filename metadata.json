@@ -1,0 +1,6 @@
+{
+  "name": "Disha — Personal AI Career OS",
+  "description": "A personal AI career companion guiding students from career confusion to clarity with adaptive roadmaps, curated opportunities, and weekly action plans.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
